@@ -1,0 +1,11 @@
+# Evita exponer claves reales (.env) y subir dependencias regenerables con Composer
+.env
+.env.*.local
+/node_modules/
+
+# Archivos locales del entorno y sistema operativo
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

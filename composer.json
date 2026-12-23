@@ -1,0 +1,20 @@
+{
+    "name": "franwil/suscripciones",
+    "description": "Ecosistema de suscripciones de Franwil Ferretería y +",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.1",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Franwil\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}

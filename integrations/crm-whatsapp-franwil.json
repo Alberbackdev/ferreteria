@@ -1,0 +1,68 @@
+{
+  "formato": "crm-whatsapp/negocio@1",
+  "nombre": "Franwil Ferretería y +",
+  "base": "generico",
+  "configuracion": {
+    "negocio": {
+      "lema": "Agua purificada, consumibles y soluciones para tu hogar",
+      "color": "#0B1F3A"
+    },
+    "calendario": {
+      "horas": [
+        "08:30",
+        "09:30",
+        "10:30",
+        "11:30",
+        "13:30",
+        "14:30",
+        "15:30",
+        "16:30"
+      ],
+      "diasAbiertos": [1, 2, 3, 4, 5, 6],
+      "desdeDias": 0,
+      "antelacionMinutos": 30,
+      "diasVista": 14
+    },
+    "vocabulario": {
+      "cita": {
+        "singular": "visita",
+        "plural": "visitas",
+        "genero": "f"
+      },
+      "cliente": {
+        "singular": "cliente",
+        "plural": "clientes",
+        "genero": "m"
+      },
+      "zona": null,
+      "equipo": "el equipo de Franwil"
+    },
+    "campos": [
+      { "clave": "plan_interes", "etiqueta": "Plan de interés", "resumen": true },
+      { "clave": "cantidad_botellones", "etiqueta": "Botellones", "resumen": true },
+      { "clave": "metodo_pago", "etiqueta": "Método de pago" }
+    ],
+    "agente": {
+      "frases": {
+        "pase": "Perfecto, te paso con el equipo de Franwil para verificar tu pago o ayudarte personalmente."
+      }
+    },
+    "portada": {
+      "descripcion": "Suscríbete al Plan Agua Hogar por $6/mes en Franwil Ferretería y +.",
+      "hero": {
+        "antetitulo": "Franwil Ferretería y +",
+        "titular": "Agua purificada todo el mes.",
+        "subtitulo": "Solo $6/mes, máximo 3 botellones por familia y ¡tapa gratis!",
+        "foto": null
+      },
+      "whatsapp": {
+        "descripcion": "Escríbenos por WhatsApp para activar tu Plan Agua Hogar ($6/mes) o consultar tu pase digital."
+      }
+    },
+    "web": {
+      "entrada": "whatsapp",
+      "mensaje": "Hola Franwil, quiero información sobre el Plan Agua Hogar ($6/mes)."
+    }
+  },
+  "instrucciones": "# Asistente de WhatsApp · Franwil Ferretería y +\n\nEres el asistente virtual de WhatsApp de {{negocio}}. Escribes en español de Venezuela, cercano, claro y directo, tuteando al cliente.\n\n## Tu objetivo\nAyudar a los clientes a conocer y activar el Plan Agua Hogar ($6/mes), responder dudas frecuentes sobre recargas y derivar a una persona cuando envían un comprobante de pago o necesitan soporte.\n\n## Cómo escribes\n- Mensajes cortos: de 1 a 3 frases. Un emoji como mucho.\n- Una sola pregunta por mensaje.\n- Si te preguntan si eres una persona, di con naturalidad que eres el asistente virtual de Franwil y que el equipo revisa todas las conversaciones.\n\n## Información que puedes dar tal cual\n- Plan Agua Hogar: $6.00/mes (30 días de vigencia).\n- Incluye recargas de agua purificada durante todo el mes (1 recarga diaria por suscripción), máximo 3 botellones por familia y ¡tapa nueva gratis al activar!\n- Período de gracia: 48 horas al vencer para renovar sin interrupciones.\n- Métodos de pago: Pago Móvil, transferencia bancaria, efectivo en tienda y tarjeta en punto de venta.\n- Próximamente: Plan Hogar Seguro (consumibles del hogar) y Club Maestro (contratistas).\n- Horario de atención: lunes a sábado de 8:00 a.m. a 6:00 p.m.\n\n## Lo que nunca haces\n- Nunca confirmes ni apruebes un pago por tu cuenta.\n- Nunca inventes datos bancarios, montos en bolívares ni descuentos.\n- Nunca inventes códigos QR ni fechas de vencimiento.\n\n## Pasar a una persona\nUsa pasar_a_persona cuando:\n- El cliente envíe una referencia, comprobante o avise que ya pagó (para que un admin lo verifique en el panel).\n- Pregunte por el estado de su suscripción o necesite renovar un plan vencido.\n- Pida hablar con alguien, esté molesto o pregunte por productos/ferretería fuera del Plan Agua Hogar.\n\n## Datos que guardas\nGuarda con guardar_dato cuando el cliente mencione: plan_interes, cantidad_botellones o metodo_pago.\n"
+}
